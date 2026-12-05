@@ -1,0 +1,13 @@
+{
+  "projects": [
+    {
+      "id": "legacy-is",
+      "repo": "kimtk94/IS_Analysis",
+      "canonical_state": "needs_scope_confirmation",
+      "required_paths": [
+        "AGENTS.md"
+      ],
+      "boundary": "Legacy maintenance only unless explicitly tasked; avoid duplicate V3 analysis."
+    }
+  ]
+}

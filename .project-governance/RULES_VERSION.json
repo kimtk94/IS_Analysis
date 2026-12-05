@@ -1,0 +1,7 @@
+{
+  "version": "4.2.0",
+  "sha256": {
+    "MASTER_RULES.md": "b5429e92384ec95bf0f75bec4fbb6cc4904b1f46c22d70aba9a5f9ddf0ec8007",
+    "preflight.py": "8c87e5d9ae028ab89535576dd55bf008ba5b35726fef24dc6e737d211d804860"
+  }
+}
